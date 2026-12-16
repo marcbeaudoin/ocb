@@ -52,6 +52,36 @@
       "summary" : "Un chatbot brandé Orange aide les clients à choisir des produits, forfaits et offres pertinents, puis les dirige vers l’achat en ligne.",
       "updated" : "2026-09-25",
       "version" : 4
+    },
+    {
+      "category" : "music",
+      "icon" : {
+        "symbol" : "music.note",
+        "tint" : "indigo"
+      },
+      "linkOrigins" : [
+        "https://open.spotify.com",
+        "https://music.apple.com",
+        "https://www.youtube.com"
+      ],
+      "mcp" : [
+
+      ],
+      "name" : "Reconnaissance musicale",
+      "networkOrigins" : [
+
+      ],
+      "permissions" : [
+        "web.search",
+        "links.open"
+      ],
+      "shots" : [
+        "shots/1.jpg"
+      ],
+      "slug" : "reconnaissance-musicale",
+      "summary" : "Aider à retrouver un morceau à partir d’un extrait ou, à défaut, d’un titre ou d’un artiste saisi, puis présenter les résultats et les liens d’écoute disponibles.",
+      "updated" : "2026-12-16",
+      "version" : 1
     }
   ],
   "publisher" : {

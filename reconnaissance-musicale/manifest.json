@@ -1,0 +1,32 @@
+{
+  "category" : "music",
+  "createdBy" : {
+    "promptVersion" : "26",
+    "provider" : "llmproxy-creation"
+  },
+  "entry" : "index.html",
+  "icon" : {
+    "symbol" : "music.note",
+    "tint" : "indigo"
+  },
+  "id" : "C3C07B8D-81D9-4305-8F83-17F14E1D955B",
+  "linkOrigins" : [
+    "https:\/\/open.spotify.com",
+    "https:\/\/music.apple.com",
+    "https:\/\/www.youtube.com"
+  ],
+  "mcp" : [
+
+  ],
+  "name" : "Reconnaissance musicale",
+  "networkOrigins" : [
+
+  ],
+  "permissions" : [
+    "web.search",
+    "links.open"
+  ],
+  "schemaVersion" : 1,
+  "summary" : "Aider à retrouver un morceau à partir d’un extrait ou, à défaut, d’un titre ou d’un artiste saisi, puis présenter les résultats et les liens d’écoute disponibles.",
+  "version" : 1
+}
